@@ -1,0 +1,11 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Azure Functions local secrets — NEVER commit
+api/local.settings.json
+.azure/
+
+# OS
+.DS_Store
